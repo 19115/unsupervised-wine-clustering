@@ -1,0 +1,6 @@
+..Wine Clustering with PCA & KMeans
+
+..Objective
+Identify natural clusters in the Wine dataset using unsupervised learning (KMeans) without using labels during training.
+
+
